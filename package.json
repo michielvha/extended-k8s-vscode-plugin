@@ -131,7 +131,7 @@
         "typescript": "^5.7.2",
         "webpack": "^5.97.1",
         "webpack-cli": "^7.0.0",
-        "ts-loader": "^9.5.1"
+        "ts-loader": "^10.0.0"
     },
     "dependencies": {
         "vscode-languageclient": "^12.0.0",
